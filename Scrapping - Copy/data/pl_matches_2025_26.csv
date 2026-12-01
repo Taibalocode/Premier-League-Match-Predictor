@@ -1,0 +1,761 @@
+team,date,start_time,venue,result,goals_for,goals_against,opponent,shots,shots_on_target,pens_made,pens_att
+Arsenal,2025-08-17,16:30,Away,W,1,0,Manchester Utd,9,3,0,0
+Arsenal,2025-08-23,17:30,Home,W,5,0,Leeds United,18,5,1,1
+Arsenal,2025-08-31,16:30,Away,L,0,1,Liverpool,11,1,0,0
+Arsenal,2025-09-13,12:30,Home,W,3,0,Nottingham,16,5,0,0
+Arsenal,2025-09-21,16:30,Home,D,1,1,Manchester City,12,3,0,0
+Arsenal,2025-09-28,16:30,Away,W,2,1,Newcastle,20,7,0,0
+Arsenal,2025-10-04,15:00,Home,W,2,0,West Ham,21,5,1,1
+Arsenal,2025-10-18,17:30,Away,W,1,0,Fulham,16,5,0,0
+Arsenal,2025-10-26,14:00,Home,W,1,0,Crystal Palace,10,3,0,0
+Arsenal,2025-11-01,15:00,Away,W,2,0,Burnley,12,8,0,0
+Arsenal,2025-11-08,17:30,Away,D,2,2,Sunderland,17,7,0,0
+Arsenal,2025-11-23,16:30,Home,W,4,1,Tottenham,17,8,0,0
+Arsenal,2025-11-30,16:30,Away,D,1,1,Chelsea,8,4,0,0
+Arsenal,2025-12-03,19:30,Home,W,2,0,Brentford,15,7,0,0
+Arsenal,2025-12-06,12:30,Away,L,1,2,Aston Villa,15,9,0,0
+Arsenal,2025-12-13,20:00,Home,W,2,1,Wolves,16,2,0,0
+Arsenal,2025-12-20,20:00,Away,W,1,0,Everton,13,2,1,1
+Arsenal,2025-12-27,15:00,Home,W,2,1,Brighton,24,6,0,0
+Arsenal,2025-12-30,20:15,Home,W,4,1,Aston Villa,22,7,0,0
+Arsenal,2026-01-03,17:30,Away,W,3,2,Bournemouth,12,5,0,0
+Arsenal,2026-01-08,20:00,Home,D,0,0,Liverpool,9,4,0,0
+Arsenal,2026-01-17,17:30,Away,D,0,0,Nottingham,15,3,0,0
+Arsenal,2026-01-25,16:30,Home,L,2,3,Manchester Utd,15,4,0,0
+Arsenal,2026-01-31,15:00,Away,W,4,0,Leeds United,14,8,0,0
+Arsenal,2026-02-07,15:00,Home,W,3,0,Sunderland,16,5,0,0
+Arsenal,2026-02-12,20:00,Away,D,1,1,Brentford,7,2,0,0
+Arsenal,2026-02-18,20:00,Away,D,2,2,Wolves,10,4,0,0
+Arsenal,2026-02-22,16:30,Away,W,4,1,Tottenham,20,7,0,0
+Arsenal,2026-03-01,16:30,Home,W,2,1,Chelsea,12,5,0,0
+Arsenal,2026-03-04,19:30,Away,W,1,0,Brighton,7,2,0,0
+Arsenal,2026-03-14,17:30,Home,W,2,0,Everton,25,7,0,0
+Arsenal,2026-04-11,12:30,Home,L,1,2,Bournemouth,15,3,1,1
+Arsenal,2026-04-19,16:30,Away,L,1,2,Manchester City,9,3,0,0
+Arsenal,2026-04-25,17:30,Home,W,1,0,Newcastle,11,4,0,0
+Arsenal,2026-05-02,17:30,Home,W,3,0,Fulham,18,9,0,0
+Arsenal,2026-05-10,16:30,Away,W,1,0,West Ham,15,4,0,0
+Arsenal,2026-05-18,20:00,Home,W,1,0,Burnley,13,3,0,0
+Arsenal,2026-05-24,16:00,Away,W,2,1,Crystal Palace,17,7,0,0
+Manchester City,2025-08-16,17:30,Away,W,4,0,Wolves,15,4,0,0
+Manchester City,2025-08-23,12:30,Home,L,0,2,Tottenham,10,4,0,0
+Manchester City,2025-08-31,14:00,Away,L,1,2,Brighton,12,3,0,0
+Manchester City,2025-09-14,16:30,Home,W,3,0,Manchester Utd,13,6,0,0
+Manchester City,2025-09-21,16:30,Away,D,1,1,Arsenal,5,3,0,0
+Manchester City,2025-09-27,15:00,Home,W,5,1,Burnley,21,8,0,0
+Manchester City,2025-10-05,16:30,Away,W,1,0,Brentford,10,4,0,0
+Manchester City,2025-10-18,15:00,Home,W,2,0,Everton,19,7,0,0
+Manchester City,2025-10-26,14:00,Away,L,0,1,Aston Villa,18,4,0,0
+Manchester City,2025-11-02,16:30,Home,W,3,1,Bournemouth,15,8,0,0
+Manchester City,2025-11-09,16:30,Home,W,3,0,Liverpool,14,6,0,1
+Manchester City,2025-11-22,17:30,Away,L,1,2,Newcastle,17,4,0,0
+Manchester City,2025-11-29,15:00,Home,W,3,2,Leeds United,18,9,0,0
+Manchester City,2025-12-02,19:30,Away,W,5,4,Fulham,11,4,0,0
+Manchester City,2025-12-06,15:00,Home,W,3,0,Sunderland,18,6,0,0
+Manchester City,2025-12-14,14:00,Away,W,3,0,Crystal Palace,7,6,1,1
+Manchester City,2025-12-20,15:00,Home,W,3,0,West Ham,17,8,0,0
+Manchester City,2025-12-27,12:30,Away,W,2,1,Nottingham,16,5,0,0
+Manchester City,2026-01-01,20:00,Away,D,0,0,Sunderland,14,4,0,0
+Manchester City,2026-01-04,17:30,Home,D,1,1,Chelsea,14,3,0,0
+Manchester City,2026-01-07,19:30,Home,D,1,1,Brighton,22,6,1,1
+Manchester City,2026-01-17,12:30,Away,L,0,2,Manchester Utd,7,1,0,0
+Manchester City,2026-01-24,15:00,Home,W,2,0,Wolves,11,4,0,0
+Manchester City,2026-02-01,16:30,Away,D,2,2,Tottenham,15,3,0,0
+Manchester City,2026-02-08,16:30,Away,W,2,1,Liverpool,17,7,1,1
+Manchester City,2026-02-11,19:30,Home,W,3,0,Fulham,13,5,0,0
+Manchester City,2026-02-21,20:00,Home,W,2,1,Newcastle,15,7,0,0
+Manchester City,2026-02-28,17:30,Away,W,1,0,Leeds United,14,5,0,0
+Manchester City,2026-03-04,19:30,Home,D,2,2,Nottingham,21,7,0,0
+Manchester City,2026-03-14,20:00,Away,D,1,1,West Ham,24,6,0,0
+Manchester City,2026-04-12,16:30,Away,W,3,0,Chelsea,18,8,0,0
+Manchester City,2026-04-19,16:30,Home,W,2,1,Arsenal,15,5,0,0
+Manchester City,2026-04-22,20:00,Away,W,1,0,Burnley,28,9,0,0
+Manchester City,2026-05-04,20:00,Away,D,3,3,Everton,21,4,0,0
+Manchester City,2026-05-09,17:30,Home,W,3,0,Brentford,25,10,0,0
+Manchester City,2026-05-13,20:00,Home,W,3,0,Crystal Palace,15,4,0,0
+Manchester City,2026-05-19,19:30,Away,D,1,1,Bournemouth,14,5,0,0
+Manchester City,2026-05-24,16:00,Home,L,1,2,Aston Villa,16,3,0,0
+Manchester Utd,2025-08-17,16:30,Home,L,0,1,Arsenal,22,7,0,0
+Manchester Utd,2025-08-24,16:30,Away,D,1,1,Fulham,10,3,0,1
+Manchester Utd,2025-08-30,15:00,Home,W,3,2,Burnley,26,6,1,1
+Manchester Utd,2025-09-14,16:30,Away,L,0,3,Manchester City,12,2,0,0
+Manchester Utd,2025-09-20,17:30,Home,W,2,1,Chelsea,11,4,0,0
+Manchester Utd,2025-09-27,12:30,Away,L,1,3,Brentford,14,6,0,1
+Manchester Utd,2025-10-04,15:00,Home,W,2,0,Sunderland,15,6,0,0
+Manchester Utd,2025-10-19,16:30,Away,W,2,1,Liverpool,12,4,0,0
+Manchester Utd,2025-10-25,17:30,Home,W,4,2,Brighton,13,9,0,0
+Manchester Utd,2025-11-01,15:00,Away,D,2,2,Nottingham,18,7,0,0
+Manchester Utd,2025-11-08,12:30,Away,D,2,2,Tottenham,5,2,0,0
+Manchester Utd,2025-11-24,20:00,Home,L,0,1,Everton,25,6,0,0
+Manchester Utd,2025-11-30,12:00,Away,W,2,1,Crystal Palace,14,6,0,0
+Manchester Utd,2025-12-04,20:00,Home,D,1,1,West Ham,17,4,0,0
+Manchester Utd,2025-12-08,20:00,Away,W,4,1,Wolves,27,10,1,1
+Manchester Utd,2025-12-15,20:00,Home,D,4,4,Bournemouth,25,9,0,0
+Manchester Utd,2025-12-21,16:30,Away,L,1,2,Aston Villa,15,6,0,0
+Manchester Utd,2025-12-26,20:00,Home,W,1,0,Newcastle,9,3,0,0
+Manchester Utd,2025-12-30,20:15,Home,D,1,1,Wolves,15,6,0,0
+Manchester Utd,2026-01-04,12:30,Away,D,1,1,Leeds United,15,2,0,0
+Manchester Utd,2026-01-07,20:15,Away,D,2,2,Burnley,30,10,0,0
+Manchester Utd,2026-01-17,12:30,Home,W,2,0,Manchester City,11,7,0,0
+Manchester Utd,2026-01-25,16:30,Away,W,3,2,Arsenal,10,3,0,0
+Manchester Utd,2026-02-01,14:00,Home,W,3,2,Fulham,13,6,0,0
+Manchester Utd,2026-02-07,12:30,Home,W,2,0,Tottenham,23,10,0,0
+Manchester Utd,2026-02-10,20:15,Away,D,1,1,West Ham,9,3,0,0
+Manchester Utd,2026-02-23,20:00,Away,W,1,0,Everton,11,3,0,0
+Manchester Utd,2026-03-01,14:00,Home,W,2,1,Crystal Palace,20,11,1,1
+Manchester Utd,2026-03-04,20:15,Away,L,1,2,Newcastle,14,5,0,0
+Manchester Utd,2026-03-15,14:00,Home,W,3,1,Aston Villa,16,6,0,0
+Manchester Utd,2026-03-20,20:00,Away,D,2,2,Bournemouth,14,5,1,1
+Manchester Utd,2026-04-13,20:00,Home,L,1,2,Leeds United,20,9,0,0
+Manchester Utd,2026-04-18,20:00,Away,W,1,0,Chelsea,4,1,0,0
+Manchester Utd,2026-04-27,20:00,Home,W,2,1,Brentford,11,6,0,0
+Manchester Utd,2026-05-03,15:30,Home,W,3,2,Liverpool,18,6,0,0
+Manchester Utd,2026-05-09,15:00,Away,D,0,0,Sunderland,11,1,0,0
+Manchester Utd,2026-05-17,12:30,Home,W,3,2,Nottingham,29,8,0,0
+Manchester Utd,2026-05-24,16:00,Away,W,3,0,Brighton,11,7,0,0
+Aston Villa,2025-08-16,12:30,Home,D,0,0,Newcastle,3,3,0,0
+Aston Villa,2025-08-23,15:00,Away,L,0,1,Brentford,17,2,0,0
+Aston Villa,2025-08-31,19:00,Home,L,0,3,Crystal Palace,13,4,0,0
+Aston Villa,2025-09-13,15:00,Away,D,0,0,Everton,7,1,0,0
+Aston Villa,2025-09-21,14:00,Away,D,1,1,Sunderland,12,2,0,0
+Aston Villa,2025-09-28,14:00,Home,W,3,1,Fulham,9,4,0,0
+Aston Villa,2025-10-05,14:00,Home,W,2,1,Burnley,15,7,0,0
+Aston Villa,2025-10-19,14:00,Away,W,2,1,Tottenham,8,2,0,0
+Aston Villa,2025-10-26,14:00,Home,W,1,0,Manchester City,9,3,0,0
+Aston Villa,2025-11-01,20:00,Away,L,0,2,Liverpool,10,3,0,0
+Aston Villa,2025-11-09,14:00,Home,W,4,0,Bournemouth,16,8,0,0
+Aston Villa,2025-11-23,14:00,Away,W,2,1,Leeds United,14,3,0,0
+Aston Villa,2025-11-30,14:05,Home,W,1,0,Wolves,16,6,0,0
+Aston Villa,2025-12-03,19:30,Away,W,4,3,Brighton,14,10,0,0
+Aston Villa,2025-12-06,12:30,Home,W,2,1,Arsenal,15,6,0,0
+Aston Villa,2025-12-14,14:00,Away,W,3,2,West Ham,7,4,0,0
+Aston Villa,2025-12-21,16:30,Home,W,2,1,Manchester Utd,12,4,0,0
+Aston Villa,2025-12-27,17:30,Away,W,2,1,Chelsea,11,8,0,0
+Aston Villa,2025-12-30,20:15,Away,L,1,4,Arsenal,11,3,0,0
+Aston Villa,2026-01-03,12:30,Home,W,3,1,Nottingham,11,4,0,0
+Aston Villa,2026-01-07,19:30,Away,D,0,0,Crystal Palace,15,3,0,0
+Aston Villa,2026-01-18,16:30,Home,L,0,1,Everton,18,5,0,0
+Aston Villa,2026-01-25,14:00,Away,W,2,0,Newcastle,14,8,0,0
+Aston Villa,2026-02-01,14:00,Home,L,0,1,Brentford,27,5,0,0
+Aston Villa,2026-02-07,15:00,Away,D,1,1,Bournemouth,7,4,0,0
+Aston Villa,2026-02-11,19:30,Home,W,1,0,Brighton,15,1,0,0
+Aston Villa,2026-02-21,15:00,Home,D,1,1,Leeds United,16,4,0,0
+Aston Villa,2026-02-27,20:00,Away,L,0,2,Wolves,14,5,0,0
+Aston Villa,2026-03-04,19:30,Home,L,1,4,Chelsea,9,4,0,0
+Aston Villa,2026-03-15,14:00,Away,L,1,3,Manchester Utd,9,2,0,0
+Aston Villa,2026-03-22,14:15,Home,W,2,0,West Ham,23,7,0,0
+Aston Villa,2026-04-12,14:00,Away,D,1,1,Nottingham,12,5,0,0
+Aston Villa,2026-04-19,14:00,Home,W,4,3,Sunderland,15,7,0,0
+Aston Villa,2026-04-25,12:30,Away,L,0,1,Fulham,10,1,0,0
+Aston Villa,2026-05-03,19:00,Home,L,1,2,Tottenham,5,1,0,0
+Aston Villa,2026-05-10,14:00,Away,D,2,2,Burnley,18,7,0,0
+Aston Villa,2026-05-15,20:00,Home,W,4,2,Liverpool,14,9,0,0
+Aston Villa,2026-05-24,16:00,Away,W,2,1,Manchester City,12,5,0,0
+Liverpool,2025-08-15,20:00,Home,W,4,2,Bournemouth,19,10,0,0
+Liverpool,2025-08-25,20:00,Away,W,3,2,Newcastle,5,4,0,0
+Liverpool,2025-08-31,16:30,Home,W,1,0,Arsenal,9,3,0,0
+Liverpool,2025-09-14,14:00,Away,W,1,0,Burnley,27,4,1,1
+Liverpool,2025-09-20,12:30,Home,W,2,1,Everton,11,3,0,0
+Liverpool,2025-09-27,15:00,Away,L,1,2,Crystal Palace,20,4,0,0
+Liverpool,2025-10-04,17:30,Away,L,1,2,Chelsea,12,2,0,0
+Liverpool,2025-10-19,16:30,Home,L,1,2,Manchester Utd,19,6,0,0
+Liverpool,2025-10-25,20:00,Away,L,2,3,Brentford,18,5,0,0
+Liverpool,2025-11-01,20:00,Home,W,2,0,Aston Villa,16,4,0,0
+Liverpool,2025-11-09,16:30,Away,L,0,3,Manchester City,7,1,0,0
+Liverpool,2025-11-22,15:00,Home,L,0,3,Nottingham,21,4,0,0
+Liverpool,2025-11-30,14:05,Away,W,2,0,West Ham,9,5,0,0
+Liverpool,2025-12-03,20:15,Home,D,1,1,Sunderland,23,4,0,0
+Liverpool,2025-12-06,17:30,Away,D,3,3,Leeds United,16,7,0,0
+Liverpool,2025-12-13,15:00,Home,W,2,0,Brighton,18,4,0,0
+Liverpool,2025-12-20,17:30,Away,W,2,1,Tottenham,8,4,0,0
+Liverpool,2025-12-27,15:00,Home,W,2,1,Wolves,14,4,0,0
+Liverpool,2026-01-01,17:30,Home,D,0,0,Leeds United,19,4,0,0
+Liverpool,2026-01-04,15:15,Away,D,2,2,Fulham,10,2,0,0
+Liverpool,2026-01-08,20:00,Away,D,0,0,Arsenal,8,0,0,0
+Liverpool,2026-01-17,15:00,Home,D,1,1,Burnley,32,11,0,1
+Liverpool,2026-01-24,17:30,Away,L,2,3,Bournemouth,14,4,0,0
+Liverpool,2026-01-31,20:00,Home,W,4,1,Newcastle,17,7,0,0
+Liverpool,2026-02-08,16:30,Home,L,1,2,Manchester City,15,4,0,0
+Liverpool,2026-02-11,20:15,Away,W,1,0,Sunderland,23,3,0,0
+Liverpool,2026-02-22,14:00,Away,W,1,0,Nottingham,10,4,0,0
+Liverpool,2026-02-28,15:00,Home,W,5,2,West Ham,18,7,0,0
+Liverpool,2026-03-03,20:15,Away,L,1,2,Wolves,19,7,0,0
+Liverpool,2026-03-15,16:30,Home,D,1,1,Tottenham,17,4,0,0
+Liverpool,2026-03-21,12:45,Away,L,1,2,Brighton,12,5,0,0
+Liverpool,2026-04-11,17:30,Home,W,2,0,Fulham,18,5,0,0
+Liverpool,2026-04-19,14:00,Away,W,2,1,Everton,14,6,0,0
+Liverpool,2026-04-25,15:00,Home,W,3,1,Crystal Palace,9,3,0,0
+Liverpool,2026-05-03,15:30,Away,L,2,3,Manchester Utd,13,5,0,0
+Liverpool,2026-05-09,12:30,Home,D,1,1,Chelsea,8,3,0,0
+Liverpool,2026-05-15,20:00,Away,L,2,4,Aston Villa,16,5,0,0
+Liverpool,2026-05-24,16:00,Home,D,1,1,Brentford,24,8,0,0
+Bournemouth,2025-08-15,20:00,Away,L,2,4,Liverpool,10,3,0,0
+Bournemouth,2025-08-23,15:00,Home,W,1,0,Wolves,14,4,0,0
+Bournemouth,2025-08-30,15:00,Away,W,1,0,Tottenham,20,6,0,0
+Bournemouth,2025-09-13,15:00,Home,W,2,1,Brighton,13,5,1,1
+Bournemouth,2025-09-21,14:00,Home,D,0,0,Newcastle,11,2,0,0
+Bournemouth,2025-09-27,15:00,Away,D,2,2,Leeds United,12,5,0,0
+Bournemouth,2025-10-03,20:00,Home,W,3,1,Fulham,11,6,0,0
+Bournemouth,2025-10-18,15:00,Away,D,3,3,Crystal Palace,8,5,0,0
+Bournemouth,2025-10-26,14:00,Home,W,2,0,Nottingham,13,5,0,0
+Bournemouth,2025-11-02,16:30,Away,L,1,3,Manchester City,8,5,0,0
+Bournemouth,2025-11-09,14:00,Away,L,0,4,Aston Villa,13,4,0,1
+Bournemouth,2025-11-22,15:00,Home,D,2,2,West Ham,28,10,1,1
+Bournemouth,2025-11-29,15:00,Away,L,2,3,Sunderland,18,6,0,0
+Bournemouth,2025-12-02,19:30,Home,L,0,1,Everton,5,2,0,0
+Bournemouth,2025-12-06,15:00,Home,D,0,0,Chelsea,13,5,0,0
+Bournemouth,2025-12-15,20:00,Away,D,4,4,Manchester Utd,14,9,0,0
+Bournemouth,2025-12-20,15:00,Home,D,1,1,Burnley,16,1,0,0
+Bournemouth,2025-12-27,15:00,Away,L,1,4,Brentford,20,10,0,0
+Bournemouth,2025-12-30,19:30,Away,D,2,2,Chelsea,17,6,0,0
+Bournemouth,2026-01-03,17:30,Home,L,2,3,Arsenal,15,3,0,0
+Bournemouth,2026-01-07,19:30,Home,W,3,2,Tottenham,11,3,0,0
+Bournemouth,2026-01-19,20:00,Away,D,1,1,Brighton,12,2,1,1
+Bournemouth,2026-01-24,17:30,Home,W,3,2,Liverpool,12,5,0,0
+Bournemouth,2026-01-31,15:00,Away,W,2,0,Wolves,9,4,0,0
+Bournemouth,2026-02-07,15:00,Home,D,1,1,Aston Villa,20,9,0,0
+Bournemouth,2026-02-10,19:30,Away,W,2,1,Everton,11,4,0,0
+Bournemouth,2026-02-21,17:30,Away,D,0,0,West Ham,10,5,0,0
+Bournemouth,2026-02-28,12:30,Home,D,1,1,Sunderland,21,5,0,0
+Bournemouth,2026-03-03,19:30,Home,D,0,0,Brentford,13,2,0,0
+Bournemouth,2026-03-14,15:00,Away,D,0,0,Burnley,22,3,0,0
+Bournemouth,2026-03-20,20:00,Home,D,2,2,Manchester Utd,16,5,1,1
+Bournemouth,2026-04-11,12:30,Away,W,2,1,Arsenal,8,3,0,0
+Bournemouth,2026-04-18,15:00,Away,W,2,1,Newcastle,12,3,0,0
+Bournemouth,2026-04-22,20:00,Home,D,2,2,Leeds United,17,7,0,0
+Bournemouth,2026-05-03,14:00,Home,W,3,0,Crystal Palace,16,5,1,1
+Bournemouth,2026-05-09,15:00,Away,W,1,0,Fulham,10,5,0,0
+Bournemouth,2026-05-19,19:30,Home,D,1,1,Manchester City,10,2,0,0
+Bournemouth,2026-05-24,16:00,Away,D,1,1,Nottingham,17,4,0,0
+Sunderland,2025-08-16,15:00,Home,W,3,0,West Ham,10,5,0,0
+Sunderland,2025-08-23,15:00,Away,L,0,2,Burnley,9,1,0,0
+Sunderland,2025-08-30,15:00,Home,W,2,1,Brentford,12,3,1,1
+Sunderland,2025-09-13,15:00,Away,D,0,0,Crystal Palace,6,0,0,0
+Sunderland,2025-09-21,14:00,Home,D,1,1,Aston Villa,14,4,0,0
+Sunderland,2025-09-27,17:30,Away,W,1,0,Nottingham,11,3,0,0
+Sunderland,2025-10-04,15:00,Away,L,0,2,Manchester Utd,8,3,0,0
+Sunderland,2025-10-18,15:00,Home,W,2,0,Wolves,8,2,0,0
+Sunderland,2025-10-25,15:00,Away,W,2,1,Chelsea,10,4,0,0
+Sunderland,2025-11-03,20:00,Home,D,1,1,Everton,17,3,0,0
+Sunderland,2025-11-08,17:30,Home,D,2,2,Arsenal,6,2,0,0
+Sunderland,2025-11-22,15:00,Away,L,0,1,Fulham,4,2,0,0
+Sunderland,2025-11-29,15:00,Home,W,3,2,Bournemouth,12,6,1,1
+Sunderland,2025-12-03,20:15,Away,D,1,1,Liverpool,9,6,0,0
+Sunderland,2025-12-06,15:00,Away,L,0,3,Manchester City,8,1,0,0
+Sunderland,2025-12-14,14:00,Home,W,1,0,Newcastle,5,1,0,0
+Sunderland,2025-12-20,15:00,Away,D,0,0,Brighton,14,6,0,0
+Sunderland,2025-12-28,14:00,Home,D,1,1,Leeds United,8,3,0,0
+Sunderland,2026-01-01,20:00,Home,D,0,0,Manchester City,10,4,0,0
+Sunderland,2026-01-04,15:00,Away,D,1,1,Tottenham,10,3,0,0
+Sunderland,2026-01-07,19:30,Away,L,0,3,Brentford,11,3,0,1
+Sunderland,2026-01-17,15:00,Home,W,2,1,Crystal Palace,13,7,0,0
+Sunderland,2026-01-24,12:30,Away,L,1,3,West Ham,7,2,0,0
+Sunderland,2026-02-02,20:00,Home,W,3,0,Burnley,14,5,0,0
+Sunderland,2026-02-07,15:00,Away,L,0,3,Arsenal,5,3,0,0
+Sunderland,2026-02-11,20:15,Home,L,0,1,Liverpool,11,2,0,0
+Sunderland,2026-02-22,14:00,Home,L,1,3,Fulham,12,2,1,1
+Sunderland,2026-02-28,12:30,Away,D,1,1,Bournemouth,8,4,0,0
+Sunderland,2026-03-03,19:30,Away,W,1,0,Leeds United,3,1,1,1
+Sunderland,2026-03-14,15:00,Home,L,0,1,Brighton,14,4,0,0
+Sunderland,2026-03-22,12:00,Away,W,2,1,Newcastle,17,7,0,0
+Sunderland,2026-04-12,14:00,Home,W,1,0,Tottenham,13,2,0,0
+Sunderland,2026-04-19,14:00,Away,L,3,4,Aston Villa,10,7,0,0
+Sunderland,2026-04-24,20:00,Home,L,0,5,Nottingham,14,4,0,0
+Sunderland,2026-05-02,15:00,Away,D,1,1,Wolves,10,2,0,0
+Sunderland,2026-05-09,15:00,Home,D,0,0,Manchester Utd,15,4,0,0
+Sunderland,2026-05-17,15:00,Away,W,3,1,Everton,7,3,0,0
+Sunderland,2026-05-24,16:00,Home,W,2,1,Chelsea,21,6,0,0
+Brighton,2025-08-16,15:00,Home,D,1,1,Fulham,10,4,1,1
+Brighton,2025-08-24,14:00,Away,L,0,2,Everton,13,4,0,1
+Brighton,2025-08-31,14:00,Home,W,2,1,Manchester City,12,7,1,1
+Brighton,2025-09-13,15:00,Away,L,1,2,Bournemouth,6,2,0,0
+Brighton,2025-09-20,15:00,Home,D,2,2,Tottenham,12,4,0,0
+Brighton,2025-09-27,15:00,Away,W,3,1,Chelsea,12,3,0,0
+Brighton,2025-10-05,14:00,Away,D,1,1,Wolves,17,6,0,0
+Brighton,2025-10-18,15:00,Home,W,2,1,Newcastle,13,5,0,0
+Brighton,2025-10-25,17:30,Away,L,2,4,Manchester Utd,17,5,0,0
+Brighton,2025-11-01,15:00,Home,W,3,0,Leeds United,14,7,0,0
+Brighton,2025-11-09,14:00,Away,D,0,0,Crystal Palace,7,3,0,0
+Brighton,2025-11-22,15:00,Home,W,2,1,Brentford,14,5,0,0
+Brighton,2025-11-30,14:05,Away,W,2,0,Nottingham,17,6,0,0
+Brighton,2025-12-03,19:30,Home,L,3,4,Aston Villa,16,7,0,0
+Brighton,2025-12-07,14:00,Home,D,1,1,West Ham,22,4,0,0
+Brighton,2025-12-13,15:00,Away,L,0,2,Liverpool,14,1,0,0
+Brighton,2025-12-20,15:00,Home,D,0,0,Sunderland,16,4,0,0
+Brighton,2025-12-27,15:00,Away,L,1,2,Arsenal,8,3,0,0
+Brighton,2025-12-30,19:30,Away,D,2,2,West Ham,16,6,1,2
+Brighton,2026-01-03,15:00,Home,W,2,0,Burnley,15,4,0,0
+Brighton,2026-01-07,19:30,Away,D,1,1,Manchester City,6,3,0,0
+Brighton,2026-01-19,20:00,Home,D,1,1,Bournemouth,17,5,0,0
+Brighton,2026-01-24,15:00,Away,L,1,2,Fulham,13,5,0,0
+Brighton,2026-01-31,15:00,Home,D,1,1,Everton,11,2,0,0
+Brighton,2026-02-08,14:00,Home,L,0,1,Crystal Palace,7,2,0,0
+Brighton,2026-02-11,19:30,Away,L,0,1,Aston Villa,9,3,0,0
+Brighton,2026-02-21,15:00,Away,W,2,0,Brentford,11,7,0,0
+Brighton,2026-03-01,14:00,Home,W,2,1,Nottingham,14,7,0,0
+Brighton,2026-03-04,19:30,Home,L,0,1,Arsenal,11,3,0,0
+Brighton,2026-03-14,15:00,Away,W,1,0,Sunderland,12,4,0,0
+Brighton,2026-03-21,12:45,Home,W,2,1,Liverpool,16,7,0,0
+Brighton,2026-04-11,15:00,Away,W,2,0,Burnley,13,6,0,0
+Brighton,2026-04-18,17:30,Away,D,2,2,Tottenham,10,3,0,0
+Brighton,2026-04-21,20:00,Home,W,3,0,Chelsea,15,9,0,0
+Brighton,2026-05-02,15:00,Away,L,1,3,Newcastle,13,4,0,0
+Brighton,2026-05-09,15:00,Home,W,3,0,Wolves,13,6,0,0
+Brighton,2026-05-17,15:00,Away,L,0,1,Leeds United,19,8,0,0
+Brighton,2026-05-24,16:00,Home,L,0,3,Manchester Utd,13,2,0,0
+Brentford,2025-08-17,14:00,Away,L,1,3,Nottingham,10,3,1,1
+Brentford,2025-08-23,15:00,Home,W,1,0,Aston Villa,9,2,0,0
+Brentford,2025-08-30,15:00,Away,L,1,2,Sunderland,7,4,0,1
+Brentford,2025-09-13,20:00,Home,D,2,2,Chelsea,7,4,0,0
+Brentford,2025-09-20,20:00,Away,L,1,3,Fulham,8,3,0,0
+Brentford,2025-09-27,12:30,Home,W,3,1,Manchester Utd,10,8,0,0
+Brentford,2025-10-05,16:30,Home,L,0,1,Manchester City,6,1,0,0
+Brentford,2025-10-20,20:00,Away,W,2,0,West Ham,22,7,0,0
+Brentford,2025-10-25,20:00,Home,W,3,2,Liverpool,17,8,1,1
+Brentford,2025-11-01,15:00,Away,L,0,2,Crystal Palace,6,2,0,0
+Brentford,2025-11-09,14:00,Home,W,3,1,Newcastle,15,7,1,1
+Brentford,2025-11-22,15:00,Away,L,1,2,Brighton,10,4,1,2
+Brentford,2025-11-29,15:00,Home,W,3,1,Burnley,14,4,1,1
+Brentford,2025-12-03,19:30,Away,L,0,2,Arsenal,6,1,0,0
+Brentford,2025-12-06,15:00,Away,L,0,2,Tottenham,4,1,0,0
+Brentford,2025-12-14,16:30,Home,D,1,1,Leeds United,7,2,0,0
+Brentford,2025-12-20,15:00,Away,W,2,0,Wolves,7,6,0,0
+Brentford,2025-12-27,15:00,Home,W,4,1,Bournemouth,15,7,0,0
+Brentford,2026-01-01,20:00,Home,D,0,0,Tottenham,7,2,0,0
+Brentford,2026-01-04,15:00,Away,W,4,2,Everton,11,7,0,0
+Brentford,2026-01-07,19:30,Home,W,3,0,Sunderland,18,6,0,0
+Brentford,2026-01-17,15:00,Away,L,0,2,Chelsea,15,5,0,0
+Brentford,2026-01-25,14:00,Home,L,0,2,Nottingham,10,1,0,0
+Brentford,2026-02-01,14:00,Away,W,1,0,Aston Villa,6,2,0,0
+Brentford,2026-02-07,17:30,Away,W,3,2,Newcastle,11,5,1,1
+Brentford,2026-02-12,20:00,Home,D,1,1,Arsenal,12,3,0,0
+Brentford,2026-02-21,15:00,Home,L,0,2,Brighton,13,3,0,0
+Brentford,2026-02-28,15:00,Away,W,4,3,Burnley,16,7,0,0
+Brentford,2026-03-03,19:30,Away,D,0,0,Bournemouth,5,2,0,0
+Brentford,2026-03-16,20:00,Home,D,2,2,Wolves,10,3,0,0
+Brentford,2026-03-21,20:00,Away,D,0,0,Leeds United,6,2,0,0
+Brentford,2026-04-11,15:00,Home,D,2,2,Everton,17,4,1,1
+Brentford,2026-04-18,12:30,Home,D,0,0,Fulham,13,4,0,0
+Brentford,2026-04-27,20:00,Away,L,1,2,Manchester Utd,12,4,0,0
+Brentford,2026-05-02,15:00,Home,W,3,0,West Ham,14,6,1,1
+Brentford,2026-05-09,17:30,Away,L,0,3,Manchester City,4,2,0,0
+Brentford,2026-05-17,15:00,Home,D,2,2,Crystal Palace,14,3,0,0
+Brentford,2026-05-24,16:00,Away,D,1,1,Liverpool,11,2,0,0
+Chelsea,2025-08-17,14:00,Home,D,0,0,Crystal Palace,19,3,0,0
+Chelsea,2025-08-22,20:00,Away,W,5,1,West Ham,12,7,0,0
+Chelsea,2025-08-30,12:30,Home,W,2,0,Fulham,13,6,1,1
+Chelsea,2025-09-13,20:00,Away,D,2,2,Brentford,16,6,0,0
+Chelsea,2025-09-20,17:30,Away,L,1,2,Manchester Utd,5,1,0,0
+Chelsea,2025-09-27,15:00,Home,L,1,3,Brighton,13,3,0,0
+Chelsea,2025-10-04,17:30,Home,W,2,1,Liverpool,12,6,0,0
+Chelsea,2025-10-18,12:30,Away,W,3,0,Nottingham,17,6,0,0
+Chelsea,2025-10-25,15:00,Home,L,1,2,Sunderland,16,7,0,0
+Chelsea,2025-11-01,17:30,Away,W,1,0,Tottenham,15,9,0,0
+Chelsea,2025-11-08,20:00,Home,W,3,0,Wolves,20,8,0,0
+Chelsea,2025-11-22,12:30,Away,W,2,0,Burnley,15,5,0,0
+Chelsea,2025-11-30,16:30,Home,D,1,1,Arsenal,11,4,0,0
+Chelsea,2025-12-03,20:15,Away,L,1,3,Leeds United,14,2,0,0
+Chelsea,2025-12-06,15:00,Away,D,0,0,Bournemouth,11,4,0,0
+Chelsea,2025-12-13,15:00,Home,W,2,0,Everton,17,5,0,0
+Chelsea,2025-12-20,12:30,Away,D,2,2,Newcastle,13,4,0,0
+Chelsea,2025-12-27,17:30,Home,L,1,2,Aston Villa,14,3,0,0
+Chelsea,2025-12-30,19:30,Home,D,2,2,Bournemouth,17,3,1,1
+Chelsea,2026-01-04,17:30,Away,D,1,1,Manchester City,8,3,0,0
+Chelsea,2026-01-07,19:30,Away,L,1,2,Fulham,14,6,0,0
+Chelsea,2026-01-17,15:00,Home,W,2,0,Brentford,6,2,1,1
+Chelsea,2026-01-25,14:00,Away,W,3,1,Crystal Palace,10,6,1,1
+Chelsea,2026-01-31,17:30,Home,W,3,2,West Ham,14,6,0,0
+Chelsea,2026-02-07,15:00,Away,W,3,1,Wolves,15,6,2,2
+Chelsea,2026-02-10,19:30,Home,D,2,2,Leeds United,19,4,1,1
+Chelsea,2026-02-21,15:00,Home,D,1,1,Burnley,12,2,0,0
+Chelsea,2026-03-01,16:30,Away,L,1,2,Arsenal,9,3,0,0
+Chelsea,2026-03-04,19:30,Away,W,4,1,Aston Villa,15,8,0,0
+Chelsea,2026-03-14,17:30,Home,L,0,1,Newcastle,22,3,0,0
+Chelsea,2026-03-21,17:30,Away,L,0,3,Everton,12,4,0,0
+Chelsea,2026-04-12,16:30,Home,L,0,3,Manchester City,12,3,0,0
+Chelsea,2026-04-18,20:00,Home,L,0,1,Manchester Utd,21,3,0,0
+Chelsea,2026-04-21,20:00,Away,L,0,3,Brighton,6,0,0,0
+Chelsea,2026-05-04,15:00,Home,L,1,3,Nottingham,21,5,0,1
+Chelsea,2026-05-09,12:30,Away,D,1,1,Liverpool,6,3,0,0
+Chelsea,2026-05-19,20:15,Home,W,2,1,Tottenham,9,4,0,0
+Chelsea,2026-05-24,16:00,Away,L,1,2,Sunderland,8,3,0,0
+Fulham,2025-08-16,15:00,Away,D,1,1,Brighton,7,2,0,0
+Fulham,2025-08-24,16:30,Home,D,1,1,Manchester Utd,13,4,0,0
+Fulham,2025-08-30,12:30,Away,L,0,2,Chelsea,11,3,0,0
+Fulham,2025-09-13,15:00,Home,W,1,0,Leeds United,5,3,0,0
+Fulham,2025-09-20,20:00,Home,W,3,1,Brentford,14,3,0,0
+Fulham,2025-09-28,14:00,Away,L,1,3,Aston Villa,11,4,0,0
+Fulham,2025-10-03,20:00,Away,L,1,3,Bournemouth,12,4,0,0
+Fulham,2025-10-18,17:30,Home,L,0,1,Arsenal,9,0,0,0
+Fulham,2025-10-25,15:00,Away,L,1,2,Newcastle,12,5,0,0
+Fulham,2025-11-01,15:00,Home,W,3,0,Wolves,19,6,0,0
+Fulham,2025-11-08,15:00,Away,L,0,2,Everton,8,4,0,0
+Fulham,2025-11-22,15:00,Home,W,1,0,Sunderland,24,6,0,0
+Fulham,2025-11-29,20:00,Away,W,2,1,Tottenham,7,3,0,0
+Fulham,2025-12-02,19:30,Home,L,4,5,Manchester City,12,6,0,0
+Fulham,2025-12-07,16:30,Home,L,1,2,Crystal Palace,12,4,0,0
+Fulham,2025-12-13,17:30,Away,W,3,2,Burnley,6,4,0,0
+Fulham,2025-12-22,20:00,Home,W,1,0,Nottingham,11,1,1,1
+Fulham,2025-12-27,15:00,Away,W,1,0,West Ham,15,4,0,0
+Fulham,2026-01-01,17:30,Away,D,1,1,Crystal Palace,17,5,0,0
+Fulham,2026-01-04,15:15,Home,D,2,2,Liverpool,8,2,0,0
+Fulham,2026-01-07,19:30,Home,W,2,1,Chelsea,16,5,0,0
+Fulham,2026-01-17,15:00,Away,L,0,1,Leeds United,8,1,0,0
+Fulham,2026-01-24,15:00,Home,W,2,1,Brighton,12,4,0,0
+Fulham,2026-02-01,14:00,Away,L,2,3,Manchester Utd,14,6,1,1
+Fulham,2026-02-07,15:00,Home,L,1,2,Everton,13,3,0,0
+Fulham,2026-02-11,19:30,Away,L,0,3,Manchester City,14,3,0,0
+Fulham,2026-02-22,14:00,Away,W,3,1,Sunderland,12,4,1,1
+Fulham,2026-03-01,14:00,Home,W,2,1,Tottenham,18,4,0,0
+Fulham,2026-03-04,19:30,Home,L,0,1,West Ham,13,5,0,0
+Fulham,2026-03-15,14:00,Away,D,0,0,Nottingham,5,0,0,0
+Fulham,2026-03-21,15:00,Home,W,3,1,Burnley,22,6,1,1
+Fulham,2026-04-11,17:30,Away,L,0,2,Liverpool,19,4,0,0
+Fulham,2026-04-18,12:30,Away,D,0,0,Brentford,11,0,0,0
+Fulham,2026-04-25,12:30,Home,W,1,0,Aston Villa,13,6,0,0
+Fulham,2026-05-02,17:30,Away,L,0,3,Arsenal,10,1,0,0
+Fulham,2026-05-09,15:00,Home,L,0,1,Bournemouth,14,2,0,0
+Fulham,2026-05-17,15:00,Away,D,1,1,Wolves,13,5,1,1
+Fulham,2026-05-24,16:00,Home,W,2,0,Newcastle,21,6,0,0
+Newcastle,2025-08-16,12:30,Away,D,0,0,Aston Villa,16,3,0,0
+Newcastle,2025-08-25,20:00,Home,L,2,3,Liverpool,10,3,0,0
+Newcastle,2025-08-30,17:30,Away,D,0,0,Leeds United,8,2,0,0
+Newcastle,2025-09-13,15:00,Home,W,1,0,Wolves,16,4,0,0
+Newcastle,2025-09-21,14:00,Away,D,0,0,Bournemouth,4,1,0,0
+Newcastle,2025-09-28,16:30,Home,L,1,2,Arsenal,8,3,0,0
+Newcastle,2025-10-05,14:00,Home,W,2,0,Nottingham,18,9,1,1
+Newcastle,2025-10-18,15:00,Away,L,1,2,Brighton,16,3,0,0
+Newcastle,2025-10-25,15:00,Home,W,2,1,Fulham,18,7,0,0
+Newcastle,2025-11-02,14:00,Away,L,1,3,West Ham,12,4,0,0
+Newcastle,2025-11-09,14:00,Away,L,1,3,Brentford,5,1,0,0
+Newcastle,2025-11-22,17:30,Home,W,2,1,Manchester City,9,5,0,0
+Newcastle,2025-11-29,17:30,Away,W,4,1,Everton,13,8,0,0
+Newcastle,2025-12-02,20:15,Home,D,2,2,Tottenham,19,7,1,1
+Newcastle,2025-12-06,15:00,Home,W,2,1,Burnley,17,7,1,1
+Newcastle,2025-12-14,14:00,Away,L,0,1,Sunderland,6,2,0,0
+Newcastle,2025-12-20,12:30,Home,D,2,2,Chelsea,11,5,0,0
+Newcastle,2025-12-26,20:00,Away,L,0,1,Manchester Utd,16,3,0,0
+Newcastle,2025-12-30,19:30,Away,W,3,1,Burnley,20,9,0,0
+Newcastle,2026-01-04,15:00,Home,W,2,0,Crystal Palace,12,7,0,0
+Newcastle,2026-01-07,20:15,Home,W,4,3,Leeds United,18,8,1,1
+Newcastle,2026-01-18,14:00,Away,D,0,0,Wolves,12,2,0,0
+Newcastle,2026-01-25,14:00,Home,L,0,2,Aston Villa,15,4,0,0
+Newcastle,2026-01-31,20:00,Away,L,1,4,Liverpool,8,2,0,0
+Newcastle,2026-02-07,17:30,Home,L,2,3,Brentford,16,4,1,1
+Newcastle,2026-02-10,19:30,Away,W,2,1,Tottenham,21,5,0,0
+Newcastle,2026-02-21,20:00,Away,L,1,2,Manchester City,13,7,0,0
+Newcastle,2026-02-28,15:00,Home,L,2,3,Everton,17,7,0,0
+Newcastle,2026-03-04,20:15,Home,W,2,1,Manchester Utd,12,5,1,1
+Newcastle,2026-03-14,17:30,Away,W,1,0,Chelsea,7,5,0,0
+Newcastle,2026-03-22,12:00,Home,L,1,2,Sunderland,16,4,0,0
+Newcastle,2026-04-12,14:00,Away,L,1,2,Crystal Palace,7,3,0,0
+Newcastle,2026-04-18,15:00,Home,L,1,2,Bournemouth,12,3,0,0
+Newcastle,2026-04-25,17:30,Away,L,0,1,Arsenal,13,3,0,0
+Newcastle,2026-05-02,15:00,Home,W,3,1,Brighton,13,6,0,0
+Newcastle,2026-05-10,14:00,Away,D,1,1,Nottingham,16,6,0,0
+Newcastle,2026-05-17,17:30,Home,W,3,1,West Ham,15,7,0,0
+Newcastle,2026-05-24,16:00,Away,L,0,2,Fulham,7,2,0,0
+Everton,2025-08-18,20:00,Away,L,0,1,Leeds United,7,1,0,0
+Everton,2025-08-24,14:00,Home,W,2,0,Brighton,11,3,0,0
+Everton,2025-08-30,15:00,Away,W,3,2,Wolves,10,4,0,0
+Everton,2025-09-13,15:00,Home,D,0,0,Aston Villa,20,2,0,0
+Everton,2025-09-20,12:30,Away,L,1,2,Liverpool,9,2,0,0
+Everton,2025-09-29,20:00,Home,D,1,1,West Ham,12,6,0,0
+Everton,2025-10-05,14:00,Home,W,2,1,Crystal Palace,14,7,1,1
+Everton,2025-10-18,15:00,Away,L,0,2,Manchester City,5,1,0,0
+Everton,2025-10-26,16:30,Home,L,0,3,Tottenham,12,2,0,0
+Everton,2025-11-03,20:00,Away,D,1,1,Sunderland,8,2,0,0
+Everton,2025-11-08,15:00,Home,W,2,0,Fulham,14,5,0,0
+Everton,2025-11-24,20:00,Away,W,1,0,Manchester Utd,3,1,0,0
+Everton,2025-11-29,17:30,Home,L,1,4,Newcastle,10,2,0,0
+Everton,2025-12-02,19:30,Away,W,1,0,Bournemouth,13,3,0,0
+Everton,2025-12-06,15:00,Home,W,3,0,Nottingham,11,5,0,0
+Everton,2025-12-13,15:00,Away,L,0,2,Chelsea,11,2,0,0
+Everton,2025-12-20,20:00,Home,L,0,1,Arsenal,5,1,0,0
+Everton,2025-12-27,15:00,Away,D,0,0,Burnley,15,6,0,0
+Everton,2025-12-30,19:30,Away,W,2,0,Nottingham,11,3,0,0
+Everton,2026-01-04,15:00,Home,L,2,4,Brentford,14,6,0,0
+Everton,2026-01-07,19:30,Home,D,1,1,Wolves,13,2,0,0
+Everton,2026-01-18,16:30,Away,W,1,0,Aston Villa,9,3,0,0
+Everton,2026-01-26,20:00,Home,D,1,1,Leeds United,10,3,0,0
+Everton,2026-01-31,15:00,Away,D,1,1,Brighton,7,4,0,0
+Everton,2026-02-07,15:00,Away,W,2,1,Fulham,16,3,0,0
+Everton,2026-02-10,19:30,Home,L,1,2,Bournemouth,16,6,1,1
+Everton,2026-02-23,20:00,Home,L,0,1,Manchester Utd,12,4,0,0
+Everton,2026-02-28,15:00,Away,W,3,2,Newcastle,9,5,0,0
+Everton,2026-03-03,19:30,Home,W,2,0,Burnley,14,5,0,0
+Everton,2026-03-14,17:30,Away,L,0,2,Arsenal,9,3,0,0
+Everton,2026-03-21,17:30,Home,W,3,0,Chelsea,10,9,0,0
+Everton,2026-04-11,15:00,Away,D,2,2,Brentford,14,7,0,0
+Everton,2026-04-19,14:00,Home,L,1,2,Liverpool,10,4,0,0
+Everton,2026-04-25,15:00,Away,L,1,2,West Ham,11,3,0,0
+Everton,2026-05-04,20:00,Home,D,3,3,Manchester City,14,6,0,0
+Everton,2026-05-10,14:00,Away,D,2,2,Crystal Palace,13,6,0,0
+Everton,2026-05-17,15:00,Home,L,1,3,Sunderland,10,4,0,0
+Everton,2026-05-24,16:00,Away,L,0,1,Tottenham,10,1,0,0
+Leeds United,2025-08-18,20:00,Home,W,1,0,Everton,21,3,1,1
+Leeds United,2025-08-23,17:30,Away,L,0,5,Arsenal,3,1,0,0
+Leeds United,2025-08-30,17:30,Home,D,0,0,Newcastle,10,1,0,0
+Leeds United,2025-09-13,15:00,Away,L,0,1,Fulham,10,3,0,0
+Leeds United,2025-09-20,15:00,Away,W,3,1,Wolves,6,4,0,0
+Leeds United,2025-09-27,15:00,Home,D,2,2,Bournemouth,19,8,0,0
+Leeds United,2025-10-04,12:30,Home,L,1,2,Tottenham,16,4,0,0
+Leeds United,2025-10-18,15:00,Away,L,0,2,Burnley,19,4,0,0
+Leeds United,2025-10-24,20:00,Home,W,2,1,West Ham,13,5,0,0
+Leeds United,2025-11-01,15:00,Away,L,0,3,Brighton,5,2,0,0
+Leeds United,2025-11-09,14:00,Away,L,1,3,Nottingham,10,3,0,0
+Leeds United,2025-11-23,14:00,Home,L,1,2,Aston Villa,14,5,0,0
+Leeds United,2025-11-29,15:00,Away,L,2,3,Manchester City,9,4,0,1
+Leeds United,2025-12-03,20:15,Home,W,3,1,Chelsea,17,5,0,0
+Leeds United,2025-12-06,17:30,Home,D,3,3,Liverpool,12,5,1,1
+Leeds United,2025-12-14,16:30,Away,D,1,1,Brentford,18,4,0,0
+Leeds United,2025-12-20,20:00,Home,W,4,1,Crystal Palace,20,8,0,0
+Leeds United,2025-12-28,14:00,Away,D,1,1,Sunderland,17,6,0,0
+Leeds United,2026-01-01,17:30,Away,D,0,0,Liverpool,4,2,0,0
+Leeds United,2026-01-04,12:30,Home,D,1,1,Manchester Utd,10,3,0,0
+Leeds United,2026-01-07,20:15,Away,L,3,4,Newcastle,14,6,1,1
+Leeds United,2026-01-17,15:00,Home,W,1,0,Fulham,14,5,0,0
+Leeds United,2026-01-26,20:00,Away,D,1,1,Everton,14,4,0,0
+Leeds United,2026-01-31,15:00,Home,L,0,4,Arsenal,3,1,0,0
+Leeds United,2026-02-06,20:00,Home,W,3,1,Nottingham,14,5,0,0
+Leeds United,2026-02-10,19:30,Away,D,2,2,Chelsea,4,2,1,1
+Leeds United,2026-02-21,15:00,Away,D,1,1,Aston Villa,14,4,0,0
+Leeds United,2026-02-28,17:30,Home,L,0,1,Manchester City,14,2,0,0
+Leeds United,2026-03-03,19:30,Home,L,0,1,Sunderland,18,4,0,0
+Leeds United,2026-03-15,14:00,Away,D,0,0,Crystal Palace,10,3,0,1
+Leeds United,2026-03-21,20:00,Home,D,0,0,Brentford,14,4,0,0
+Leeds United,2026-04-13,20:00,Away,W,2,1,Manchester Utd,15,6,0,0
+Leeds United,2026-04-18,15:00,Home,W,3,0,Wolves,17,6,1,1
+Leeds United,2026-04-22,20:00,Away,D,2,2,Bournemouth,10,3,0,0
+Leeds United,2026-05-01,20:00,Home,W,3,1,Burnley,18,8,0,0
+Leeds United,2026-05-11,20:00,Away,D,1,1,Tottenham,11,4,1,1
+Leeds United,2026-05-17,15:00,Home,W,1,0,Brighton,7,1,0,0
+Leeds United,2026-05-24,16:00,Away,L,0,3,West Ham,13,3,0,0
+Crystal Palace,2025-08-17,14:00,Away,D,0,0,Chelsea,12,4,0,0
+Crystal Palace,2025-08-24,14:00,Home,D,1,1,Nottingham,8,4,0,0
+Crystal Palace,2025-08-31,19:00,Away,W,3,0,Aston Villa,6,4,1,1
+Crystal Palace,2025-09-13,15:00,Home,D,0,0,Sunderland,14,6,0,0
+Crystal Palace,2025-09-20,15:00,Away,W,2,1,West Ham,18,3,0,0
+Crystal Palace,2025-09-27,15:00,Home,W,2,1,Liverpool,16,7,0,0
+Crystal Palace,2025-10-05,14:00,Away,L,1,2,Everton,15,8,0,0
+Crystal Palace,2025-10-18,15:00,Home,D,3,3,Bournemouth,20,7,1,1
+Crystal Palace,2025-10-26,14:00,Away,L,0,1,Arsenal,7,1,0,0
+Crystal Palace,2025-11-01,15:00,Home,W,2,0,Brentford,9,2,0,0
+Crystal Palace,2025-11-09,14:00,Home,D,0,0,Brighton,10,2,0,0
+Crystal Palace,2025-11-22,15:00,Away,W,2,0,Wolves,10,4,0,0
+Crystal Palace,2025-11-30,12:00,Home,L,1,2,Manchester Utd,14,3,1,1
+Crystal Palace,2025-12-03,19:30,Away,W,1,0,Burnley,3,3,0,0
+Crystal Palace,2025-12-07,16:30,Away,W,2,1,Fulham,11,5,0,0
+Crystal Palace,2025-12-14,14:00,Home,L,0,3,Manchester City,16,4,0,0
+Crystal Palace,2025-12-20,20:00,Away,L,1,4,Leeds United,9,3,1,1
+Crystal Palace,2025-12-28,16:30,Home,L,0,1,Tottenham,15,2,0,0
+Crystal Palace,2026-01-01,17:30,Home,D,1,1,Fulham,11,2,0,0
+Crystal Palace,2026-01-04,15:00,Away,L,0,2,Newcastle,11,1,0,0
+Crystal Palace,2026-01-07,19:30,Home,D,0,0,Aston Villa,11,5,0,0
+Crystal Palace,2026-01-17,15:00,Away,L,1,2,Sunderland,6,2,0,0
+Crystal Palace,2026-01-25,14:00,Home,L,1,3,Chelsea,13,7,0,0
+Crystal Palace,2026-02-01,14:00,Away,D,1,1,Nottingham,14,3,1,1
+Crystal Palace,2026-02-08,14:00,Away,W,1,0,Brighton,7,4,0,0
+Crystal Palace,2026-02-11,19:40,Home,L,2,3,Burnley,21,3,0,0
+Crystal Palace,2026-02-22,14:00,Home,W,1,0,Wolves,14,3,0,0
+Crystal Palace,2026-03-01,14:00,Away,L,1,2,Manchester Utd,8,3,0,0
+Crystal Palace,2026-03-05,20:00,Away,W,3,1,Tottenham,9,4,1,1
+Crystal Palace,2026-03-15,14:00,Home,D,0,0,Leeds United,12,0,0,0
+Crystal Palace,2026-04-12,14:00,Home,W,2,1,Newcastle,11,5,1,1
+Crystal Palace,2026-04-20,20:00,Home,D,0,0,West Ham,9,1,0,0
+Crystal Palace,2026-04-25,15:00,Away,L,1,3,Liverpool,14,7,0,0
+Crystal Palace,2026-05-03,14:00,Away,L,0,3,Bournemouth,7,1,0,0
+Crystal Palace,2026-05-10,14:00,Home,D,2,2,Everton,21,8,0,0
+Crystal Palace,2026-05-13,20:00,Away,L,0,3,Manchester City,6,2,0,0
+Crystal Palace,2026-05-17,15:00,Away,D,2,2,Brentford,16,5,1,1
+Crystal Palace,2026-05-24,16:00,Home,L,1,2,Arsenal,8,3,0,0
+Nottingham,2025-08-17,14:00,Home,W,3,1,Brentford,11,5,0,0
+Nottingham,2025-08-24,14:00,Away,D,1,1,Crystal Palace,9,1,0,0
+Nottingham,2025-08-31,14:00,Home,L,0,3,West Ham,11,3,0,0
+Nottingham,2025-09-13,12:30,Away,L,0,3,Arsenal,5,1,0,0
+Nottingham,2025-09-20,15:00,Away,D,1,1,Burnley,17,8,0,0
+Nottingham,2025-09-27,17:30,Home,L,0,1,Sunderland,22,6,0,0
+Nottingham,2025-10-05,14:00,Away,L,0,2,Newcastle,5,4,0,0
+Nottingham,2025-10-18,12:30,Home,L,0,3,Chelsea,12,2,0,0
+Nottingham,2025-10-26,14:00,Away,L,0,2,Bournemouth,8,4,0,0
+Nottingham,2025-11-01,15:00,Home,D,2,2,Manchester Utd,17,3,0,0
+Nottingham,2025-11-09,14:00,Home,W,3,1,Leeds United,14,6,1,1
+Nottingham,2025-11-22,15:00,Away,W,3,0,Liverpool,15,7,0,0
+Nottingham,2025-11-30,14:05,Home,L,0,2,Brighton,19,3,0,0
+Nottingham,2025-12-03,19:30,Away,W,1,0,Wolves,10,3,0,0
+Nottingham,2025-12-06,15:00,Away,L,0,3,Everton,7,3,0,0
+Nottingham,2025-12-14,14:00,Home,W,3,0,Tottenham,15,6,0,0
+Nottingham,2025-12-22,20:00,Away,L,0,1,Fulham,12,2,0,0
+Nottingham,2025-12-27,12:30,Home,L,1,2,Manchester City,7,2,0,0
+Nottingham,2025-12-30,19:30,Home,L,0,2,Everton,21,6,0,0
+Nottingham,2026-01-03,12:30,Away,L,1,3,Aston Villa,10,5,0,0
+Nottingham,2026-01-06,20:00,Away,W,2,1,West Ham,13,5,1,1
+Nottingham,2026-01-17,17:30,Home,D,0,0,Arsenal,6,0,0,0
+Nottingham,2026-01-25,14:00,Away,W,2,0,Brentford,7,2,0,0
+Nottingham,2026-02-01,14:00,Home,D,1,1,Crystal Palace,9,1,0,0
+Nottingham,2026-02-06,20:00,Away,L,1,3,Leeds United,16,6,0,0
+Nottingham,2026-02-11,19:30,Home,D,0,0,Wolves,35,10,0,0
+Nottingham,2026-02-22,14:00,Home,L,0,1,Liverpool,18,2,0,0
+Nottingham,2026-03-01,14:00,Away,L,1,2,Brighton,13,4,0,0
+Nottingham,2026-03-04,19:30,Away,D,2,2,Manchester City,9,4,0,0
+Nottingham,2026-03-15,14:00,Home,D,0,0,Fulham,11,2,0,0
+Nottingham,2026-03-22,14:15,Away,W,3,0,Tottenham,8,7,0,0
+Nottingham,2026-04-12,14:00,Home,D,1,1,Aston Villa,15,4,0,0
+Nottingham,2026-04-19,14:00,Home,W,4,1,Burnley,10,4,0,0
+Nottingham,2026-04-24,20:00,Away,W,5,0,Sunderland,10,6,0,0
+Nottingham,2026-05-04,15:00,Away,W,3,1,Chelsea,6,4,1,1
+Nottingham,2026-05-10,14:00,Home,D,1,1,Newcastle,17,6,0,0
+Nottingham,2026-05-17,12:30,Away,L,2,3,Manchester Utd,11,4,0,0
+Nottingham,2026-05-24,16:00,Home,D,1,1,Bournemouth,15,5,0,0
+Tottenham,2025-08-16,15:00,Home,W,3,0,Burnley,16,6,0,0
+Tottenham,2025-08-23,12:30,Away,W,2,0,Manchester City,12,5,0,0
+Tottenham,2025-08-30,15:00,Home,L,0,1,Bournemouth,5,1,0,0
+Tottenham,2025-09-13,17:30,Away,W,3,0,West Ham,14,5,0,0
+Tottenham,2025-09-20,15:00,Away,D,2,2,Brighton,11,3,0,0
+Tottenham,2025-09-27,20:00,Home,D,1,1,Wolves,10,3,0,0
+Tottenham,2025-10-04,12:30,Away,W,2,1,Leeds United,9,3,0,0
+Tottenham,2025-10-19,14:00,Home,L,1,2,Aston Villa,9,3,0,0
+Tottenham,2025-10-26,16:30,Away,W,3,0,Everton,7,4,0,0
+Tottenham,2025-11-01,17:30,Home,L,0,1,Chelsea,3,1,0,0
+Tottenham,2025-11-08,12:30,Home,D,2,2,Manchester Utd,10,4,0,0
+Tottenham,2025-11-23,16:30,Away,L,1,4,Arsenal,3,2,0,0
+Tottenham,2025-11-29,20:00,Home,L,1,2,Fulham,14,2,0,0
+Tottenham,2025-12-02,20:15,Away,D,2,2,Newcastle,8,2,0,0
+Tottenham,2025-12-06,15:00,Home,W,2,0,Brentford,15,7,0,0
+Tottenham,2025-12-14,14:00,Away,L,0,3,Nottingham,6,1,0,0
+Tottenham,2025-12-20,17:30,Home,L,1,2,Liverpool,15,4,0,0
+Tottenham,2025-12-28,16:30,Away,W,1,0,Crystal Palace,8,4,0,0
+Tottenham,2026-01-01,20:00,Away,D,0,0,Brentford,9,3,0,0
+Tottenham,2026-01-04,15:00,Home,D,1,1,Sunderland,13,5,0,0
+Tottenham,2026-01-07,19:30,Away,L,2,3,Bournemouth,16,4,0,0
+Tottenham,2026-01-17,15:00,Home,L,1,2,West Ham,21,6,0,0
+Tottenham,2026-01-24,15:00,Away,D,2,2,Burnley,18,11,0,0
+Tottenham,2026-02-01,16:30,Home,D,2,2,Manchester City,12,6,0,0
+Tottenham,2026-02-07,12:30,Away,L,0,2,Manchester Utd,7,1,0,0
+Tottenham,2026-02-10,19:30,Home,L,1,2,Newcastle,16,2,0,0
+Tottenham,2026-02-22,16:30,Home,L,1,4,Arsenal,6,5,0,0
+Tottenham,2026-03-01,14:00,Away,L,1,2,Fulham,13,1,0,0
+Tottenham,2026-03-05,20:00,Home,L,1,3,Crystal Palace,12,4,0,0
+Tottenham,2026-03-15,16:30,Away,D,1,1,Liverpool,13,7,0,0
+Tottenham,2026-03-22,14:15,Home,L,0,3,Nottingham,14,3,0,0
+Tottenham,2026-04-12,14:00,Away,L,0,1,Sunderland,11,7,0,0
+Tottenham,2026-04-18,17:30,Home,D,2,2,Brighton,13,6,0,0
+Tottenham,2026-04-25,15:00,Away,W,1,0,Wolves,11,2,0,0
+Tottenham,2026-05-03,19:00,Away,W,2,1,Aston Villa,10,5,0,0
+Tottenham,2026-05-11,20:00,Home,D,1,1,Leeds United,16,3,0,0
+Tottenham,2026-05-19,20:15,Away,L,1,2,Chelsea,9,3,0,0
+Tottenham,2026-05-24,16:00,Home,W,1,0,Everton,20,2,0,0
+West Ham,2025-08-16,15:00,Away,L,0,3,Sunderland,12,4,0,0
+West Ham,2025-08-22,20:00,Home,L,1,5,Chelsea,12,4,0,0
+West Ham,2025-08-31,14:00,Away,W,3,0,Nottingham,12,8,1,1
+West Ham,2025-09-13,17:30,Home,L,0,3,Tottenham,7,4,0,0
+West Ham,2025-09-20,15:00,Home,L,1,2,Crystal Palace,8,3,0,0
+West Ham,2025-09-29,20:00,Away,D,1,1,Everton,14,3,0,0
+West Ham,2025-10-04,15:00,Away,L,0,2,Arsenal,4,0,0,0
+West Ham,2025-10-20,20:00,Home,L,0,2,Brentford,7,1,0,0
+West Ham,2025-10-24,20:00,Away,L,1,2,Leeds United,9,3,0,0
+West Ham,2025-11-02,14:00,Home,W,3,1,Newcastle,15,9,0,0
+West Ham,2025-11-08,15:00,Home,W,3,2,Burnley,15,6,0,0
+West Ham,2025-11-22,15:00,Away,D,2,2,Bournemouth,5,2,0,0
+West Ham,2025-11-30,14:05,Home,L,0,2,Liverpool,7,0,0,0
+West Ham,2025-12-04,20:00,Away,D,1,1,Manchester Utd,11,3,0,0
+West Ham,2025-12-07,14:00,Away,D,1,1,Brighton,14,5,0,0
+West Ham,2025-12-14,14:00,Home,L,2,3,Aston Villa,10,3,0,0
+West Ham,2025-12-20,15:00,Away,L,0,3,Manchester City,7,3,0,0
+West Ham,2025-12-27,15:00,Home,L,0,1,Fulham,11,2,0,0
+West Ham,2025-12-30,19:30,Home,D,2,2,Brighton,10,4,1,1
+West Ham,2026-01-03,15:00,Away,L,0,3,Wolves,6,0,0,0
+West Ham,2026-01-06,20:00,Home,L,1,2,Nottingham,14,3,0,0
+West Ham,2026-01-17,15:00,Away,W,2,1,Tottenham,17,4,0,0
+West Ham,2026-01-24,12:30,Home,W,3,1,Sunderland,13,5,1,1
+West Ham,2026-01-31,17:30,Away,L,2,3,Chelsea,11,6,0,0
+West Ham,2026-02-07,15:00,Away,W,2,0,Burnley,6,4,0,0
+West Ham,2026-02-10,20:15,Home,D,1,1,Manchester Utd,7,3,0,0
+West Ham,2026-02-21,17:30,Home,D,0,0,Bournemouth,20,3,0,0
+West Ham,2026-02-28,15:00,Away,L,2,5,Liverpool,11,4,0,0
+West Ham,2026-03-04,19:30,Away,W,1,0,Fulham,9,3,0,0
+West Ham,2026-03-14,20:00,Home,D,1,1,Manchester City,1,1,0,0
+West Ham,2026-03-22,14:15,Away,L,0,2,Aston Villa,9,1,0,0
+West Ham,2026-04-10,20:00,Home,W,4,0,Wolves,18,7,0,0
+West Ham,2026-04-20,20:00,Away,D,0,0,Crystal Palace,9,4,0,0
+West Ham,2026-04-25,15:00,Home,W,2,1,Everton,10,3,0,0
+West Ham,2026-05-02,15:00,Away,L,0,3,Brentford,13,4,0,0
+West Ham,2026-05-10,16:30,Home,L,0,1,Arsenal,9,3,0,0
+West Ham,2026-05-17,17:30,Away,L,1,3,Newcastle,15,8,0,0
+West Ham,2026-05-24,16:00,Home,W,3,0,Leeds United,16,9,0,0
+Burnley,2025-08-16,15:00,Away,L,0,3,Tottenham,14,4,0,0
+Burnley,2025-08-23,15:00,Home,W,2,0,Sunderland,7,2,0,0
+Burnley,2025-08-30,15:00,Away,L,2,3,Manchester Utd,6,3,0,0
+Burnley,2025-09-14,14:00,Home,L,0,1,Liverpool,3,0,0,0
+Burnley,2025-09-20,15:00,Home,D,1,1,Nottingham,12,5,0,0
+Burnley,2025-09-27,15:00,Away,L,1,5,Manchester City,9,2,0,0
+Burnley,2025-10-05,14:00,Away,L,1,2,Aston Villa,5,2,0,0
+Burnley,2025-10-18,15:00,Home,W,2,0,Leeds United,4,3,0,0
+Burnley,2025-10-26,14:00,Away,W,3,2,Wolves,11,7,0,0
+Burnley,2025-11-01,15:00,Home,L,0,2,Arsenal,3,0,0,0
+Burnley,2025-11-08,15:00,Away,L,2,3,West Ham,16,7,0,0
+Burnley,2025-11-22,12:30,Home,L,0,2,Chelsea,8,2,0,0
+Burnley,2025-11-29,15:00,Away,L,1,3,Brentford,6,2,1,1
+Burnley,2025-12-03,19:30,Home,L,0,1,Crystal Palace,11,4,0,0
+Burnley,2025-12-06,15:00,Away,L,1,2,Newcastle,9,3,1,1
+Burnley,2025-12-13,17:30,Home,L,2,3,Fulham,16,8,0,0
+Burnley,2025-12-20,15:00,Away,D,1,1,Bournemouth,4,1,0,0
+Burnley,2025-12-27,15:00,Home,D,0,0,Everton,16,0,0,0
+Burnley,2025-12-30,19:30,Home,L,1,3,Newcastle,15,4,0,0
+Burnley,2026-01-03,15:00,Away,L,0,2,Brighton,5,3,0,0
+Burnley,2026-01-07,20:15,Home,D,2,2,Manchester Utd,7,1,0,0
+Burnley,2026-01-17,15:00,Away,D,1,1,Liverpool,7,1,0,0
+Burnley,2026-01-24,15:00,Home,D,2,2,Tottenham,9,4,0,0
+Burnley,2026-02-02,20:00,Away,L,0,3,Sunderland,5,0,0,0
+Burnley,2026-02-07,15:00,Home,L,0,2,West Ham,18,5,0,0
+Burnley,2026-02-11,19:40,Away,W,3,2,Crystal Palace,8,3,0,0
+Burnley,2026-02-21,15:00,Away,D,1,1,Chelsea,12,4,0,0
+Burnley,2026-02-28,15:00,Home,L,3,4,Brentford,12,3,0,0
+Burnley,2026-03-03,19:30,Away,L,0,2,Everton,5,2,0,0
+Burnley,2026-03-14,15:00,Home,D,0,0,Bournemouth,15,2,0,0
+Burnley,2026-03-21,15:00,Away,L,1,3,Fulham,9,5,0,0
+Burnley,2026-04-11,15:00,Home,L,0,2,Brighton,10,5,0,0
+Burnley,2026-04-19,14:00,Away,L,1,4,Nottingham,4,3,0,0
+Burnley,2026-04-22,20:00,Home,L,0,1,Manchester City,9,1,0,0
+Burnley,2026-05-01,20:00,Away,L,1,3,Leeds United,9,3,0,0
+Burnley,2026-05-10,14:00,Home,D,2,2,Aston Villa,15,6,0,0
+Burnley,2026-05-18,20:00,Away,L,0,1,Arsenal,5,0,0,0
+Burnley,2026-05-24,16:00,Home,D,1,1,Wolves,16,8,0,0
+Wolves,2025-08-16,17:30,Home,L,0,4,Manchester City,9,3,0,0
+Wolves,2025-08-23,15:00,Away,L,0,1,Bournemouth,6,1,0,0
+Wolves,2025-08-30,15:00,Home,L,2,3,Everton,12,4,0,0
+Wolves,2025-09-13,15:00,Away,L,0,1,Newcastle,8,3,0,0
+Wolves,2025-09-20,15:00,Home,L,1,3,Leeds United,16,6,0,0
+Wolves,2025-09-27,20:00,Away,D,1,1,Tottenham,9,3,0,0
+Wolves,2025-10-05,14:00,Home,D,1,1,Brighton,6,3,0,0
+Wolves,2025-10-18,15:00,Away,L,0,2,Sunderland,16,3,0,0
+Wolves,2025-10-26,14:00,Home,L,2,3,Burnley,15,7,1,1
+Wolves,2025-11-01,15:00,Away,L,0,3,Fulham,5,2,0,0
+Wolves,2025-11-08,20:00,Away,L,0,3,Chelsea,3,0,0,0
+Wolves,2025-11-22,15:00,Home,L,0,2,Crystal Palace,8,1,0,0
+Wolves,2025-11-30,14:05,Away,L,0,1,Aston Villa,9,4,0,0
+Wolves,2025-12-03,19:30,Home,L,0,1,Nottingham,5,1,0,0
+Wolves,2025-12-08,20:00,Home,L,1,4,Manchester Utd,8,2,0,0
+Wolves,2025-12-13,20:00,Away,L,1,2,Arsenal,3,2,0,0
+Wolves,2025-12-20,15:00,Home,L,0,2,Brentford,9,2,0,1
+Wolves,2025-12-27,15:00,Away,L,1,2,Liverpool,9,4,0,0
+Wolves,2025-12-30,20:15,Away,D,1,1,Manchester Utd,11,4,0,0
+Wolves,2026-01-03,15:00,Home,W,3,0,West Ham,11,8,1,1
+Wolves,2026-01-07,19:30,Away,D,1,1,Everton,12,4,0,0
+Wolves,2026-01-18,14:00,Home,D,0,0,Newcastle,6,2,0,0
+Wolves,2026-01-24,15:00,Away,L,0,2,Manchester City,11,1,0,0
+Wolves,2026-01-31,15:00,Home,L,0,2,Bournemouth,17,7,0,0
+Wolves,2026-02-07,15:00,Home,L,1,3,Chelsea,11,3,0,0
+Wolves,2026-02-11,19:30,Away,D,0,0,Nottingham,7,3,0,0
+Wolves,2026-02-18,20:00,Home,D,2,2,Arsenal,5,2,0,0
+Wolves,2026-02-22,14:00,Away,L,0,1,Crystal Palace,12,7,0,1
+Wolves,2026-02-27,20:00,Home,W,2,0,Aston Villa,9,2,0,0
+Wolves,2026-03-03,20:15,Home,W,2,1,Liverpool,4,3,0,0
+Wolves,2026-03-16,20:00,Away,D,2,2,Brentford,13,4,0,0
+Wolves,2026-04-10,20:00,Away,L,0,4,West Ham,14,3,0,0
+Wolves,2026-04-18,15:00,Away,L,0,3,Leeds United,7,2,0,0
+Wolves,2026-04-25,15:00,Home,L,0,1,Tottenham,11,2,0,0
+Wolves,2026-05-02,15:00,Home,D,1,1,Sunderland,20,7,0,0
+Wolves,2026-05-09,15:00,Away,L,0,3,Brighton,5,1,0,0
+Wolves,2026-05-17,15:00,Home,D,1,1,Fulham,11,3,0,0
+Wolves,2026-05-24,16:00,Away,D,1,1,Burnley,16,4,1,1
