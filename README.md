@@ -11,4 +11,5 @@ A machine learning pipeline that predicts Premier League match winners from each
 
 **Win probabilities:** every match also gets a calibrated win probability (sigmoid scaling). Brier score on 2025/26: 0.216 vs. 0.232 for a base-rate guess (7% better).
 
-The notebook is `Scrapping - Copy/MatchPredictor.ipynb`. See the top of the notebook for the Dec 2026 changes.
+**LIVE:** a live prediction site on Google Cloud Run, with a weekly scraper that pulls new matches and updates each upcoming game's win probabilities.
+
