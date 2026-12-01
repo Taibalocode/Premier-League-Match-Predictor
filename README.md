@@ -9,3 +9,6 @@ A machine learning pipeline that predicts Premier League match winners from each
 
 **Result:** 64.7% precision on predicted wins (22 of 34) vs. a 36.4% base win rate. Elo was the most important feature.
 
+**Win probabilities:** every match also gets a calibrated win probability (sigmoid scaling). Brier score on 2025/26: 0.216 vs. 0.232 for a base-rate guess (7% better).
+
+The notebook is `Scrapping - Copy/MatchPredictor.ipynb`. See the top of the notebook for the Dec 2026 changes.
