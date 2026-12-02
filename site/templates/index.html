@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier League predictions for {{ d.season }}</title>
+<style>
+  @font-face { font-family: "Barlow Condensed"; font-weight: 500; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-condensed-latin-500-normal.woff2') }}") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-condensed-latin-600-normal.woff2') }}") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-condensed-latin-700-normal.woff2') }}") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 400; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 500; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-latin-500-normal.woff2') }}") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 600; font-display: swap; src: url("{{ url_for('static', filename='fonts/barlow-latin-600-normal.woff2') }}") format("woff2"); }
+
+  :root {
+    --turf: #E6ECE4;      /* page: pale pitch green */
+    --chalk: #F7F9F6;     /* raised surfaces, like pitch markings */
+    --ink: #13202E;       /* text and the floodlit night of the hero */
+    --muted: #5D6A73;
+    --line: #CBD5CB;
+    --draw: #B9C2BA;
+    --right: #1E7A46;
+    --wrong: #B23A2E;
+    --cond: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+    --body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--turf); color: var(--ink); font: 400 17px/1.5 var(--body); }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  /* top bar */
+  .bar-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 22px 0; }
+  .brand { font: 700 22px/1 var(--cond); letter-spacing: .01em; }
+  .updated { color: var(--muted); font-size: 14px; }
+
+  /* hero: the round's strongest call, set like a stadium scoreboard */
+  .hero { background: var(--ink); color: var(--chalk); border-radius: 18px; padding: 34px 36px 30px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; inset: auto -10% -60% auto; width: 60%; aspect-ratio: 1; border: 2px solid rgba(247,249,246,.08); border-radius: 50%; }
+  .hero p { margin: 0; color: #A9B6C0; font-size: 16px; }
+  .scoreboard { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 18px; margin: 18px 0 20px; }
+  .side { min-width: 0; }
+  .side.away { text-align: right; }
+  .team-big { font: 700 clamp(30px, 6.2vw, 64px)/.92 var(--cond); letter-spacing: -.005em; overflow-wrap: anywhere; }
+  .pct-big { font: 600 clamp(52px, 11vw, 120px)/.85 var(--cond); font-variant-numeric: tabular-nums; }
+  .pct-big small { font-size: .42em; margin-left: 2px; }
+  .vs { font: 500 22px/1 var(--cond); color: #7F8D98; padding-bottom: 10px; }
+  .hero .bar { height: 14px; margin-top: 0; }
+  .hero .bar span { font-size: 0; }
+  .hero-foot { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; font-size: 15px; color: #A9B6C0; }
+
+  /* fixtures */
+  h2 { font: 700 30px/1.1 var(--cond); margin: 56px 0 6px; }
+  .lede { margin: 0 0 18px; color: var(--muted); max-width: 62ch; }
+  h3 { font: 600 20px/1.2 var(--cond); margin: 28px 0 10px; color: var(--muted); }
+  .fixtures { list-style: none; margin: 0; padding: 0; background: var(--chalk); border-radius: 14px; }
+  .fixture { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 2.1fr) minmax(0, 1fr) 54px; align-items: center; gap: 16px; padding: 14px 18px; }
+  .fixture + .fixture { border-top: 1px solid var(--line); }
+  .name { font: 600 21px/1.1 var(--cond); }
+  .name.home { text-align: right; }
+  .kick { color: var(--muted); font-size: 14px; text-align: right; font-variant-numeric: tabular-nums; }
+  .confident { display: block; font: 500 13px/1.2 var(--body); color: var(--right); margin-top: 3px; }
+
+  .bar { display: flex; height: 30px; border-radius: 7px; overflow: hidden; background: var(--draw); }
+  .bar span { display: flex; align-items: center; justify-content: center; font: 600 15px/1 var(--cond); font-variant-numeric: tabular-nums; min-width: 0; white-space: nowrap; transform-origin: center; }
+  .bar .draw { background: var(--draw); color: var(--ink); }
+  @media (prefers-reduced-motion: no-preference) {
+    .bar span { animation: grow .7s cubic-bezier(.2,.7,.2,1) both; }
+    .bar .home { transform-origin: right; } .bar .away { transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  }
+
+  /* season record */
+  .record { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 18px; }
+  .record div { border-top: 3px solid var(--ink); padding-top: 12px; }
+  .record strong { display: block; font: 600 46px/1 var(--cond); font-variant-numeric: tabular-nums; }
+  .record span { display: block; color: var(--muted); font-size: 15px; margin-top: 6px; }
+
+  table { width: 100%; border-collapse: collapse; margin-top: 18px; background: var(--chalk); border-radius: 14px; overflow: hidden; font-variant-numeric: tabular-nums; }
+  th, td { padding: 11px 16px; text-align: left; }
+  th { font: 600 15px/1.2 var(--body); color: var(--muted); border-bottom: 1px solid var(--line); }
+  td { border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  .score { font: 600 19px/1 var(--cond); }
+  .ok { color: var(--right); font-weight: 600; } .no { color: var(--wrong); font-weight: 600; }
+
+  footer { margin: 64px 0 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; max-width: 70ch; }
+  footer p { margin: 0 0 8px; }
+
+  @media (max-width: 680px) {
+    body { font-size: 16px; }
+    .hero { padding: 26px 22px 22px; border-radius: 14px; }
+    .fixture { grid-template-columns: 1fr 1fr; grid-template-areas: "home away" "bar bar" "kick kick"; gap: 8px 12px; }
+    .fixture .home { grid-area: home; text-align: left; } .fixture .away { grid-area: away; text-align: right; }
+    .fixture .bar { grid-area: bar; } .fixture .kick { grid-area: kick; text-align: left; }
+    .record { grid-template-columns: 1fr; gap: 18px; }
+    .hide-sm { display: none; }
+    th, td { padding: 10px 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar-top">
+    <div class="brand">Premier League Predictor</div>
+    <div class="updated">Updated {{ d.updated }}</div>
+  </div>
+
+  {% if headline %}
+  {% set c = colours(headline.home, headline.away) %}{% set hc_home = on_dark(c.home) %}{% set hc_away = on_dark(c.away) %}
+  {% set fav_home = headline.p_home >= headline.p_away %}
+  <section class="hero" aria-label="Strongest call this round">
+    <p>The model's strongest call this round</p>
+    <div class="scoreboard">
+      <div class="side home">
+        <div class="pct-big" style="color: {{ hc_home if fav_home else '#A9B6C0' }}">{{ (100*headline.p_home)|round|int }}<small>%</small></div>
+        <div class="team-big">{{ headline.home }}</div>
+      </div>
+      <div class="vs">v</div>
+      <div class="side away">
+        <div class="pct-big" style="color: {{ hc_away if not fav_home else '#A9B6C0' }}">{{ (100*headline.p_away)|round|int }}<small>%</small></div>
+        <div class="team-big">{{ headline.away }}</div>
+      </div>
+    </div>
+    <div class="bar" role="img" aria-label="{{ headline.home }} {{ (100*headline.p_home)|round|int }}%, draw {{ (100*headline.p_draw)|round|int }}%, {{ headline.away }} {{ (100*headline.p_away)|round|int }}%">
+      <span class="home" style="width:{{ 100*headline.p_home }}%; background:{{ hc_home }}"></span>
+      <span class="draw" style="width:{{ 100*headline.p_draw }}%"></span>
+      <span class="away" style="width:{{ 100*headline.p_away }}%; background:{{ hc_away }}"></span>
+    </div>
+    <div class="hero-foot"><span>{{ headline.date }}, {{ headline.time }}</span><span>Draw {{ (100*headline.p_draw)|round|int }}%</span></div>
+  </section>
+  {% endif %}
+
+  <h2>This round</h2>
+  <p class="lede">Chance of a home win, draw or away win for each game. A team the model gives {{ (100*d.pick_threshold)|int }}% or more is marked as a confident pick.</p>
+  {% for day, games in days %}
+  <h3>{{ day }}</h3>
+  <ul class="fixtures">
+    {% for m in games %}
+    {% set c = colours(m.home, m.away) %}
+    <li class="fixture">
+      <div class="name home">{{ m.home }}{% if m.pick == m.home %}<span class="confident">Confident pick</span>{% endif %}</div>
+      <div class="bar" role="img" aria-label="{{ m.home }} {{ (100*m.p_home)|round|int }}%, draw {{ (100*m.p_draw)|round|int }}%, {{ m.away }} {{ (100*m.p_away)|round|int }}%">
+        <span class="home" style="width:{{ 100*m.p_home }}%; background:{{ c.home }}; color:{{ c.home_text }}">{{ (100*m.p_home)|round|int }}%</span>
+        <span class="draw" style="width:{{ 100*m.p_draw }}%">{{ (100*m.p_draw)|round|int }}%</span>
+        <span class="away" style="width:{{ 100*m.p_away }}%; background:{{ c.away }}; color:{{ c.away_text }}">{{ (100*m.p_away)|round|int }}%</span>
+      </div>
+      <div class="name away">{{ m.away }}{% if m.pick == m.away %}<span class="confident">Confident pick</span>{% endif %}</div>
+      <div class="kick">{{ m.time }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="lede">No games are scheduled right now, usually because of an international break. New predictions appear as soon as the next round is announced.</p>
+  {% endfor %}
+
+  {% if d.record %}
+  <h2>How it's doing in {{ d.season }}</h2>
+  <p class="lede">Every prediction this season comes from a model trained only on earlier seasons, so it never saw these results before calling them.</p>
+  <div class="record">
+    <div><strong>{{ (100 * d.record.favourite_won / d.record.matches)|round|int }}%</strong><span>of games won by the model's favourite ({{ d.record.favourite_won }} of {{ d.record.matches }}; draws count as misses)</span></div>
+    <div><strong>{{ "%.3f"|format(d.record.brier) }}</strong><span>Brier score, against {{ "%.3f"|format(d.record.brier_base) }} for always guessing the average win rate. Lower is better.</span></div>
+    {% if d.backtest %}<div><strong>{{ (100 * d.backtest.precision)|round|int }}%</strong><span>of confident picks won in a {{ d.backtest_season }} backtest ({{ d.backtest.picks_correct }} of {{ d.backtest.picks }})</span></div>{% endif %}
+  </div>
+
+  {% if d.recent %}
+  <table>
+    <tr><th>Match</th><th>Score</th><th class="hide-sm">Predicted home / away</th><th>Favourite won</th></tr>
+    {% for r in d.recent %}
+    <tr>
+      <td>{{ r.home }} v {{ r.away }}<div class="kick" style="text-align:left">{{ r.date }}</div></td>
+      <td class="score">{{ r.score }}</td>
+      <td class="hide-sm">{{ (100*r.p_home)|round|int }}% / {{ (100*r.p_away)|round|int }}%</td>
+      <td class="{{ 'ok' if r.favourite_won else 'no' }}">{{ 'Yes' if r.favourite_won else 'No' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+  {% endif %}
+
+  <footer>
+    <p>The model is a calibrated Random Forest. It looks at each team's Elo rating and its last five games: goals scored and conceded, shots, shots on target, points and goal difference, plus who's at home.</p>
+    <p>Results and fixtures come from <a href="https://www.football-data.co.uk">football-data.co.uk</a> and refresh every Monday and Thursday morning. Code is on <a href="https://github.com/Taibalocode/Premier-League-Match-Predictor">GitHub</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
