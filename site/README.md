@@ -10,3 +10,4 @@ A Flask app on Google Cloud Run that shows win probabilities for upcoming Premie
 Predictions are stored in a Cloud Storage bucket. The refresh token lives in Secret Manager and is checked with a constant-time comparison. The container runs as a non-root user and the app sends basic security headers.
 
 See `DEPLOY.md` to deploy it.
+https://pl-predictor-544553502625.us-east1.run.app
